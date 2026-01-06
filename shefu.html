@@ -16,12 +16,6 @@
         ::placeholder {
             color: aqua;
         }
-
-        #result {
-            margin-top: 10px;
-            color: white;
-            font-weight: bold;
-        }
     </style>
 </head>
 
@@ -37,17 +31,19 @@
         <input type="password" placeholder="PASSWORD" required><br><br>
 
         <button type="submit">Sign in</button>
-
-        <div id="result"></div>
     </form>
 
     <script>
         function chris(event) {
+            event.preventDefault();
 
             const username = document.getElementById("name").value;
 
-            alert(
-                "Welcome " + username + "! Successfully logged in ✅");
+            // save username
+            localStorage.setItem("username", username);
+
+            // redirect
+            window.location.href = "landing page.html";
         }
     </script>
 </body>

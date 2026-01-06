@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Landing Page</title>
+</head>
+
+<body>
+    <h2 id="message"></h2>
+
+    <script>
+        const username = localStorage.getItem("username");
+
+        document.getElementById("message").innerHTML =
+            "Welcome " + username + ", successfully logged in ✅";
+    </script>
+</body>
+</html>
