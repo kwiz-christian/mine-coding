@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>login</title>
+    <style>
+        form {
+            height: 320px;
+            width: 300px;
+            background-color: blueviolet;
+            color: violet;
+            border-radius: 12px;
+            border-style: solid;
+            padding: 12px;
+        }
+
+        ::placeholder {
+            color: aqua;
+        }
+
+        #result {
+            margin-top: 10px;
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <form onsubmit="chris(event)">
+        <label>INPUT USER NAME</label><br>
+        <input type="text" placeholder="user name" id="name" required><br>
+
+        <label>EMAIL</label><br>
+        <input type="email" placeholder="EMAIL" required><br>
+
+        <label>PASSWORD</label><br>
+        <input type="password" placeholder="PASSWORD" required><br><br>
+
+        <button type="submit">Sign in</button>
+
+        <div id="result"></div>
+    </form>
+
+    <script>
+        function chris(event) {
+
+            const username = document.getElementById("name").value;
+
+            alert(
+                "Welcome " + username + "! Successfully logged in ✅");
+        }
+    </script>
+</body>
+</html>
