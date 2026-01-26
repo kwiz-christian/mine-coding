@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EasyNet</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">EasyNet</div>
+
+  <select id="categoryFilter">
+    <option value="all">All</option>
+    <option value="movies">Movies</option>
+    <option value="music">Music</option>
+  </select>
+
+  <div class="actions">
+    <button id="homeBtn">Home</button>
+    <button id="uploadBtn">Upload</button>
+    <div class="user-profile">
+      <img id="profilePic" src="default-avatar.png" alt="avatar">
+      <span id="usernameDisplay"></span>
+      <input type="file" id="changePic" style="display:none;">
+      <button id="changePicBtn">Change Pic</button>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </div>
+</header>
+
+<main id="feed" class="feed"></main>
+
+<section id="upload" class="upload hidden">
+  <h2>Upload Video</h2>
+  <input type="file" id="videoFile" accept="video/*">
+  <input type="text" id="videoTitle" placeholder="Video title">
+  <select id="videoCategory">
+    <option value="movies">Movies</option>
+    <option value="music">Music</option>
+  </select>
+  <button id="postBtn">Post</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

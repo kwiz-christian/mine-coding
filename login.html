@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EasyNet Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+<div class="login-box">
+  <h1>EasyNet</h1>
+
+  <input type="text" id="username" placeholder="Enter your username">
+  <input type="password" id="password" placeholder="Enter your password">
+
+  <button id="loginBtn" type="button">Login</button>
+
+  <p style="font-size:12px;opacity:.7;margin-top:10px">
+    Use any username & password to login
+  </p>
+</div>
+
+<script>
+document.getElementById("loginBtn").onclick = () => {
+  const username = document.getElementById("username").value.trim();
+  if (!username) {
+    alert("Please enter a username");
+    return;
+  }
+
+  // Save username and default picture
+  localStorage.setItem("username", username);
+  if (!localStorage.getItem("profilePic")) {
+    localStorage.setItem("profilePic", "default-avatar.png"); // you can put a default avatar
+  }
+
+  // Go to main page
+  window.location.href = "index.html";
+};
+</script>
+</body>
+</html>
